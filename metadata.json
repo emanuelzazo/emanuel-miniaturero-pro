@@ -1,0 +1,6 @@
+{
+  "name": "Emanuel Miniaturero Pro",
+  "description": "Portafolio de diseño de miniaturas para YouTube: galería de trabajos, comparativas de miniatura mala vs. miniatura pro, branding y animación de logos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
